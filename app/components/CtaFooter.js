@@ -1,5 +1,6 @@
 'use client'
 import { useState } from 'react'
+import ClutchFooterBadges from './ClutchFooterBadges'
 
 export default function CtaFooter({ currentPage, pageId = '69eb3a8cb30f30e3f2767eca' }) {
   const isIndex = currentPage === 'index'
@@ -108,9 +109,12 @@ export default function CtaFooter({ currentPage, pageId = '69eb3a8cb30f30e3f2767
           <section className="footer-dark">
             <div className="container-2">
               <div className="footer-wrapper">
-                <a href="/" aria-current={isIndex ? 'page' : undefined} className={`footer-brand w-inline-block${isIndex ? ' w--current' : ''}`}>
-                  <img src="/images/d4a2f07d-f866-43be-8f7d-c5a06a741532_removalai_preview.webp" loading="lazy" width="213" alt="" />
-                </a>
+                <div className="footer-brand-col">
+                  <a href="/" aria-current={isIndex ? 'page' : undefined} className={`footer-brand w-inline-block${isIndex ? ' w--current' : ''}`}>
+                    <img src="/images/d4a2f07d-f866-43be-8f7d-c5a06a741532_removalai_preview.webp" loading="lazy" width="213" alt="" />
+                  </a>
+                  <ClutchFooterBadges />
+                </div>
                 <div className="footer-content">
                   <div id={`w-node-_184cf12b-41f7-09e1-bf4d-d891dfbd7ef1-${pageId}`} className="footer-block">
                     <div className="title-small">Services</div>

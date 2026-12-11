@@ -1,3 +1,5 @@
+import ClutchWidget from '../ClutchWidget'
+
 export default function HeroSection() {
   return (
     <section id="home" className="section">
@@ -40,6 +42,7 @@ export default function HeroSection() {
               <img src="/images/testimonial-avt.png" loading="lazy" width="40" alt="avatar-2" className="avatar-img" />
               <img src="/images/x1xllikg31n39xrrccou.avif" loading="lazy" width="40" height="Auto" alt="avatar-3" className="avatar-img" />
               <img src="/images/brian.webp" loading="lazy" width="40" height="Auto" alt="avatar-4" className="avatar-img" />
+              <ClutchWidget />
             </div>
             <div className="rating-div">
               <img loading="lazy" src="/images/star-icon.svg" alt="star-icon" className="star-icon" />

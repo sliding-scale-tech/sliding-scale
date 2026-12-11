@@ -91,3 +91,77 @@ html.w-mod-js:not(.w-mod-ix3) :is(.preload-logo, .preload-text, .hero-heading-h1
   cursor: pointer;
   line-height: 1;
 }
+
+/* Clutch logo as the last circle in the hero avatar group.
+   Clutch's type-10 frame is 57x92 with its 43px logo at (7,42); crop and scale it into the 36px inside of the ring. */
+.clutch-avatar {
+  display: inline-block;
+  position: relative;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  background: #17313b;
+}
+
+/* Line the photos and the Clutch circle up on the same row */
+.avatar-block .avatar-img {
+  vertical-align: middle;
+}
+
+.clutch-avatar .clutch-widget {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 57px;
+  height: 92px;
+  transform-origin: 0 0;
+  transform: translate(-5.86px, -35.16px) scale(0.8372);
+}
+
+.clutch-avatar .clutch-widget iframe {
+  width: 57px !important;
+  height: 92px !important;
+}
+
+/* Footer: logo with the Clutch award badges in a row underneath */
+.footer-brand-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-badges {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.footer-badge {
+  width: 90px;
+  height: 90px;
+  border: 0;
+  flex: none;
+}
+
+/* The logo's wide-screen shift now moves the whole column so the badges stay under it */
+@media screen and (min-width: 1280px) {
+  .footer-brand-col {
+    margin-left: -100px;
+  }
+
+  .footer-brand-col .footer-brand {
+    margin-left: 0;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .footer-brand-col {
+    align-items: center;
+  }
+
+  .footer-badges {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
