@@ -70,6 +70,29 @@ export default function RootLayout({ children }) {
             __html: `!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);`,
           }}
         />
+        {/* Google Analytics 4 (property: slidingscale.xyz) */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-N9H8LZ9CJP"
+        ></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-N9H8LZ9CJP');`,
+          }}
+        />
+        {/* Microsoft Clarity (project: Sliding Scale website) */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(c,l,a,r,i,t,y){
+c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "zuwc0y87ig");`,
+          }}
+        />
       </head>
       <body>
         {children}
